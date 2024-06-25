@@ -5,3 +5,5 @@ BPLA မှ ပြုလုပ်ပေးထားသော VPN ဆာဗာမ
 [အသုံးပြုနိုင်မည့် Software များ](https://github.com/soonyelnet/VPN/wiki/Related-Softwares)
 
 [Free ဆာဗာ များ ထည့်သွင်းခြင်း](https://github.com/soonyelnet/VPN/wiki/Subscription-Group)
+
+[အင်တာနက် မြန်အောင် လုပ်ခြင်း](https://github.com/soonyelnet/VPN/wiki/Quick-Internet)
