@@ -2,6 +2,7 @@
 ထိုသို့ပြုလုပ်ရန်အတွက် အောက်ပါအတိုင်း v2ray ထည့်သုံးရသည့် app တွင် per app proxy / split tunnel စသည့် Setting များ ရှာ၍ ချိန်ညှိထားနိုင်ပါသည်
 
 Setting ထဲမှ per app proxy ကို နှိပ်ပါ
+
 ![image](https://github.com/soonyelnet/VPN/assets/173189062/23b974fd-72ae-44ef-8ac4-ba2eed0518c7)
 
 Bypass mode ကို off ထားပြီး
