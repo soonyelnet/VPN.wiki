@@ -1,8 +1,10 @@
-Welcome to the VPN wiki!
+# Welcome to the BPLA VPN wiki!
 
-v2rayNG software သုံးပြီး Subscription လင့်ခ်ထည့်ခြင်း
+## v2rayNG software သုံးပြီး Subscription လင့်ခ်ထည့်ခြင်း
 
-Subscription Group ကို နှိပ်ပါ
+`Subscription link ကို မိမိ နှင့် ဆက်သွယ်ထားသော Page Admin ထံမှ တောင်းပြီး ကော်ပီ ကူးထားရန် လိုအပ်ပါသည်`
+
+### Subscription Group ကို နှိပ်ပါ
 ![](https://github.com/soonyelnet/VPN/blob/main/images/sub1.jpeg)
 
 အပေါင်းကို နှိပ်ပါ
