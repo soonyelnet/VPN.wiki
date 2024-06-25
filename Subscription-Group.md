@@ -1,5 +1,3 @@
-# Welcome to the BPLA VPN wiki!
-
 ## v2rayNG software သုံးပြီး Subscription လင့်ခ်ထည့်ခြင်း
 
 `Subscription link ကို မိမိ နှင့် ဆက်သွယ်ထားသော Page Admin ထံမှ တောင်းပြီး ကော်ပီ ကူးထားရန် လိုအပ်ပါသည်`
